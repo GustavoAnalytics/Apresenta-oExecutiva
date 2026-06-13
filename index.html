@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cruz & Farias Consultoria | Apresentação Executiva</title>
+<style>
+:root{
+  --bg:#030407;--panel:#0b0f16;--panel2:#111827;--text:#f8fafc;--muted:#a3adba;
+  --orange:#ff7a00;--orange2:#ff9f1c;--line:rgba(255,255,255,.13);--green:#22c55e;--red:#ef4444;
+  --shadow:0 34px 110px rgba(0,0,0,.55);--radius:30px;
+}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Inter,Segoe UI,Arial,sans-serif;background:#020308;color:var(--text);overflow-x:hidden}.deck{width:100%}.topbar{position:fixed;right:22px;top:18px;z-index:50;display:flex;gap:10px}.topbar button{border:1px solid var(--line);background:rgba(3,7,18,.72);color:white;padding:11px 15px;border-radius:14px;font-weight:900;cursor:pointer;backdrop-filter:blur(14px)}.side{position:fixed;left:0;top:0;bottom:0;width:292px;background:linear-gradient(180deg,rgba(2,6,23,.96),rgba(3,7,18,.92));border-right:1px solid var(--line);padding:26px 18px;z-index:40}.brand{display:flex;gap:13px;align-items:center;margin-bottom:22px}.logo{width:54px;height:54px;border-radius:17px;background:linear-gradient(135deg,var(--orange),#ff3d00);display:grid;place-items:center;font-weight:1000;font-size:23px;box-shadow:0 18px 50px rgba(255,122,0,.32)}.brand h1{font-size:18px;line-height:1.02}.brand span{font-size:11px;color:var(--muted);letter-spacing:.18em;text-transform:uppercase}.nav{display:grid;gap:5px;max-height:calc(100vh - 142px);overflow:auto;padding-right:4px}.nav button{border:0;background:transparent;color:#cbd5e1;text-align:left;padding:10px 12px;border-radius:13px;cursor:pointer;font-size:12px;font-weight:800;transition:.25s}.nav button:hover,.nav button.active{background:rgba(255,122,0,.15);color:white}.main{margin-left:292px}.slide{min-height:100vh;position:relative;overflow:hidden;display:flex;align-items:center;padding:50px 5vw;border-bottom:1px solid var(--line);background:radial-gradient(circle at 18% 0,#172033 0,#05070b 33%,#020308 100%)}.slide::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.35),rgba(0,0,0,.78));z-index:1}.bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:saturate(1.05) contrast(1.04);opacity:.62}.bg.contain{background-size:contain;background-repeat:no-repeat;background-color:#020308}.content{position:relative;z-index:3;width:100%;max-width:1360px;margin:0 auto}.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--orange2);font-size:12px;text-transform:uppercase;letter-spacing:.17em;font-weight:1000;margin-bottom:18px}.kicker::before{content:"";width:42px;height:3px;background:linear-gradient(90deg,var(--orange),transparent);border-radius:99px}h2{font-size:clamp(32px,4vw,68px);line-height:.93;letter-spacing:-.07em;max-width:1080px;margin-bottom:22px}.lead{font-size:clamp(18px,1.85vw,26px);line-height:1.45;color:#dbe3ee;max-width:940px}.orange{color:var(--orange)}.muted{color:var(--muted)}.split{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}.panel{background:linear-gradient(145deg,rgba(17,24,39,.86),rgba(2,6,23,.72));border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);backdrop-filter:blur(14px);position:relative;overflow:hidden}.panel::after{content:"";position:absolute;right:-40px;top:-40px;width:130px;height:130px;background:radial-gradient(circle,rgba(255,122,0,.22),transparent 68%)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.cards.four{grid-template-columns:repeat(4,1fr)}.card{background:rgba(255,255,255,.055);border:1px solid var(--line);border-radius:22px;padding:16px}.icon{width:54px;height:54px;border-radius:17px;background:rgba(255,122,0,.15);border:1px solid rgba(255,122,0,.3);display:grid;place-items:center;font-size:25px;margin-bottom:14px}.card h3,.panel h3{font-size:22px;margin-bottom:9px}.card p,.panel p,.list li{color:#cfd7e3;line-height:1.5}.list{display:grid;gap:12px;list-style:none;margin-top:18px}.list li{padding:13px 14px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.08);border-radius:14px}.badges{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.pill{padding:10px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);font-weight:900;color:#e8edf4}.image-box{min-height:520px;border-radius:34px;background-size:cover;background-position:center;border:1px solid var(--line);box-shadow:var(--shadow);position:relative;overflow:hidden}.image-box::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.72))}.img-title{position:absolute;left:28px;right:28px;bottom:26px;z-index:2}.img-title h3{font-size:34px;letter-spacing:-.04em}.img-title p{color:#d6dce6;margin-top:8px;line-height:1.45}.problem-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:28px}.problem,.ok{padding:16px 18px;border-radius:16px;font-weight:900;border:1px solid rgba(239,68,68,.28);background:rgba(239,68,68,.08);color:#fee2e2}.ok{border-color:rgba(34,197,94,.28);background:rgba(34,197,94,.08);color:#dcfce7}.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:34px}.step{padding:21px;border-radius:22px;background:rgba(255,255,255,.055);border:1px solid var(--line);position:relative}.num{width:50px;height:50px;border-radius:16px;background:linear-gradient(135deg,var(--orange),#ff3d00);display:grid;place-items:center;font-weight:1000;margin-bottom:13px}.step:not(:last-child)::after{content:"→";position:absolute;right:-13px;top:32px;color:var(--orange);font-size:24px;font-weight:1000}.compare{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}.before h3{color:#fca5a5}.after h3{color:#86efac}.price{font-size:52px;font-weight:1000;color:var(--orange2);letter-spacing:-.06em;margin:8px 0}.cta{text-align:center;margin:auto;max-width:1050px}.quote{font-size:clamp(44px,5.4vw,82px);line-height:1.02;letter-spacing:-.07em;font-weight:1000}.quote small{display:block;color:var(--orange2);font-size:20px;letter-spacing:0;margin-top:22px}.btn{display:inline-flex;margin-top:28px;padding:16px 25px;border-radius:16px;background:linear-gradient(135deg,var(--orange),#ff3d00);color:white;text-decoration:none;font-weight:1000;box-shadow:0 18px 50px rgba(255,122,0,.35)}.calc{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px}.calc label{display:block;margin:12px 0 8px;color:var(--muted);font-weight:800}.calc input{width:100%;padding:15px 16px;border-radius:15px;border:1px solid var(--line);background:rgba(255,255,255,.07);color:white;font-size:16px}.result strong{font-size:64px;color:var(--green);letter-spacing:-.06em}.print-note{position:fixed;left:312px;bottom:18px;z-index:60;color:#94a3b8;font-size:12px;background:rgba(2,6,23,.7);border:1px solid var(--line);padding:8px 12px;border-radius:999px;backdrop-filter:blur(12px)}@media(max-width:1100px){.side,.topbar,.print-note{display:none}.main{margin-left:0}.slide{padding:60px 24px}.split,.cards,.cards.four,.steps,.compare,.problem-grid,.calc{grid-template-columns:1fr}.step::after{display:none}.image-box{min-height:420px}h2{font-size:42px}}@media print{@page{size:1920px 1080px;margin:0}.side,.topbar,.print-note{display:none}.main{margin:0}.slide{width:1920px;height:1080px;min-height:1080px;page-break-after:always;padding:72px 110px}.content{max-width:1700px}.image-box,.panel{box-shadow:none}body{background:#020308}.bg{opacity:.68}}
+
+/* =========================================================
+   MENU RECOLHÍVEL + ANIMAÇÕES EXECUTIVAS
+   ========================================================= */
+
+.toggle-sidebar{
+  position:fixed;
+  top:20px;
+  left:20px;
+  z-index:9999;
+  width:52px;
+  height:52px;
+  border:1px solid rgba(255,255,255,.14);
+  border-radius:16px;
+  background:rgba(3,4,7,.82);
+  color:#fff;
+  font-size:24px;
+  cursor:pointer;
+  backdrop-filter:blur(14px);
+  box-shadow:0 16px 50px rgba(0,0,0,.42);
+  transition:transform .28s ease, background .28s ease, border-color .28s ease;
+}
+.toggle-sidebar:hover{
+  background:linear-gradient(135deg,var(--orange),#ff4d00);
+  border-color:rgba(255,122,0,.65);
+  transform:translateY(-2px);
+}
+.sidebar{
+  transition:transform .42s cubic-bezier(.2,.8,.2,1);
+}
+.main{
+  transition:margin-left .42s cubic-bezier(.2,.8,.2,1), width .42s cubic-bezier(.2,.8,.2,1);
+}
+.sidebar-hidden .sidebar{
+  transform:translateX(-105%);
+}
+.sidebar-hidden .main{
+  margin-left:0;
+  width:100%;
+}
+
+/* Barra de progresso da apresentação */
+.progress-bar{
+  position:fixed;
+  top:0;
+  left:0;
+  height:4px;
+  width:0%;
+  z-index:9998;
+  background:linear-gradient(90deg,var(--orange),var(--orange2));
+  box-shadow:0 0 22px rgba(255,122,0,.72);
+  transition:width .2s linear;
+}
+
+/* Indicador de slide */
+.slide-counter{
+  position:fixed;
+  right:24px;
+  bottom:22px;
+  z-index:9998;
+  padding:10px 14px;
+  border:1px solid rgba(255,255,255,.14);
+  border-radius:999px;
+  background:rgba(3,4,7,.72);
+  color:#dbeafe;
+  backdrop-filter:blur(14px);
+  font-weight:900;
+  font-size:12px;
+  letter-spacing:.08em;
+}
+
+/* Animações base */
+[data-animate]{
+  opacity:0;
+  will-change:transform, opacity, filter;
+}
+section.is-visible [data-animate]{
+  animation-duration:.9s;
+  animation-fill-mode:both;
+  animation-timing-function:cubic-bezier(.16,1,.3,1);
+  animation-delay:var(--delay,0ms);
+}
+
+/* Variações de entrada */
+section.is-visible [data-animate="fade-up"]{animation-name:fadeUp;}
+section.is-visible [data-animate="fade-down"]{animation-name:fadeDown;}
+section.is-visible [data-animate="fade-left"]{animation-name:fadeLeft;}
+section.is-visible [data-animate="fade-right"]{animation-name:fadeRight;}
+section.is-visible [data-animate="zoom-in"]{animation-name:zoomIn;}
+section.is-visible [data-animate="reveal"]{animation-name:revealText;}
+section.is-visible [data-animate="blur-in"]{animation-name:blurIn;}
+section.is-visible [data-animate="scale-soft"]{animation-name:scaleSoft;}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(34px);}
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes fadeDown{
+  from{opacity:0;transform:translateY(-28px);}
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes fadeLeft{
+  from{opacity:0;transform:translateX(42px);}
+  to{opacity:1;transform:translateX(0);}
+}
+@keyframes fadeRight{
+  from{opacity:0;transform:translateX(-42px);}
+  to{opacity:1;transform:translateX(0);}
+}
+@keyframes zoomIn{
+  from{opacity:0;transform:scale(.92);}
+  to{opacity:1;transform:scale(1);}
+}
+@keyframes revealText{
+  from{opacity:0;clip-path:inset(0 100% 0 0);transform:translateY(12px);}
+  to{opacity:1;clip-path:inset(0 0 0 0);transform:translateY(0);}
+}
+@keyframes blurIn{
+  from{opacity:0;filter:blur(14px);transform:translateY(18px);}
+  to{opacity:1;filter:blur(0);transform:translateY(0);}
+}
+@keyframes scaleSoft{
+  from{opacity:0;transform:scale(.96) translateY(16px);}
+  to{opacity:1;transform:scale(1) translateY(0);}
+}
+
+/* Efeito premium nos títulos */
+section.is-visible h2[data-animate]{
+  text-shadow:0 18px 60px rgba(0,0,0,.5);
+}
+section.is-visible .orange{
+  animation:pulseOrange 2.4s ease-in-out infinite alternate;
+}
+@keyframes pulseOrange{
+  from{text-shadow:0 0 0 rgba(255,122,0,0);}
+  to{text-shadow:0 0 24px rgba(255,122,0,.42);}
+}
+
+/* Cards e imagens com presença */
+.card, .image-card, .visual, .node, .step, .before, .after{
+  transition:transform .35s ease, border-color .35s ease, box-shadow .35s ease;
+}
+.card:hover, .image-card:hover, .visual:hover, .node:hover, .step:hover, .before:hover, .after:hover{
+  transform:translateY(-5px);
+  border-color:rgba(255,122,0,.38);
+  box-shadow:0 34px 100px rgba(0,0,0,.58);
+}
+
+/* Animação leve de fundo */
+.image-card{
+  background-size:cover;
+  background-position:center;
+}
+section.is-visible .image-card{
+  animation:softKenBurns 12s ease-out both;
+}
+@keyframes softKenBurns{
+  from{background-size:104%;}
+  to{background-size:112%;}
+}
+
+/* Respeita usuários com redução de movimento */
+@media (prefers-reduced-motion: reduce){
+  [data-animate], section.is-visible [data-animate], section.is-visible .image-card, .orange{
+    animation:none!important;
+    opacity:1!important;
+    transform:none!important;
+    filter:none!important;
+    clip-path:none!important;
+  }
+  .card:hover, .image-card:hover, .visual:hover, .node:hover, .step:hover, .before:hover, .after:hover{
+    transform:none;
+  }
+}
+
+/* Impressão/PDF: tudo visível sem animação */
+@media print{
+  .toggle-sidebar,.progress-bar,.slide-counter{display:none!important;}
+  [data-animate]{
+    opacity:1!important;
+    transform:none!important;
+    filter:none!important;
+    clip-path:none!important;
+    animation:none!important;
+  }
+}
+
+
+
+/* =========================================================
+   MENU SUPERIOR SUSPENSO / RECOLHÍVEL - VERSÃO AJUSTADA
+   ========================================================= */
+.side,
+.toggle-sidebar,
+.print-note,
+.topbar{
+  display:none!important;
+}
+.main{
+  margin-left:0!important;
+  width:100%!important;
+}
+.top-menu{
+  position:fixed;
+  top:14px;
+  left:50%;
+  transform:translateX(-50%);
+  z-index:10000;
+  width:min(94vw,1480px);
+  display:grid;
+  grid-template-columns:auto 1fr auto;
+  align-items:center;
+  gap:14px;
+  padding:12px 14px;
+  border:1px solid rgba(255,255,255,.14);
+  border-radius:24px;
+  background:rgba(3,4,7,.72);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  box-shadow:0 24px 80px rgba(0,0,0,.42);
+  transition:transform .35s cubic-bezier(.2,.8,.2,1), opacity .35s ease, width .35s ease;
+}
+.top-menu-brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  min-width:max-content;
+}
+.top-menu-brand .logo{
+  width:44px;
+  height:44px;
+  border-radius:15px;
+  font-size:18px;
+}
+.top-menu-brand h1{
+  font-size:15px;
+  line-height:1.05;
+}
+.top-menu-brand span{
+  display:block;
+  color:var(--muted);
+  font-size:10px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  margin-top:2px;
+}
+.top-menu-nav{
+  display:flex!important;
+  gap:6px!important;
+  max-height:none!important;
+  overflow-x:auto!important;
+  overflow-y:hidden!important;
+  padding:0 4px!important;
+  scrollbar-width:none;
+  white-space:nowrap;
+  mask-image:linear-gradient(90deg, transparent 0, #000 18px, #000 calc(100% - 18px), transparent 100%);
+}
+.top-menu-nav::-webkit-scrollbar{display:none;}
+.top-menu-nav button{
+  flex:0 0 auto;
+  border:0;
+  background:transparent;
+  color:#cbd5e1;
+  text-align:center;
+  padding:10px 12px;
+  border-radius:13px;
+  cursor:pointer;
+  font-size:12px;
+  font-weight:900;
+  transition:.25s ease;
+}
+.top-menu-nav button:hover,
+.top-menu-nav button.active{
+  background:linear-gradient(135deg,rgba(255,122,0,.95),rgba(255,77,0,.95));
+  color:#fff;
+  box-shadow:0 12px 30px rgba(255,122,0,.22);
+}
+.top-menu-actions{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  min-width:max-content;
+}
+.menu-action,
+.menu-toggle{
+  border:1px solid rgba(255,255,255,.14);
+  background:rgba(255,255,255,.06);
+  color:#fff;
+  padding:11px 13px;
+  border-radius:14px;
+  font-weight:1000;
+  cursor:pointer;
+  transition:.25s ease;
+}
+.menu-action:hover,
+.menu-toggle:hover{
+  background:linear-gradient(135deg,var(--orange),#ff4d00);
+  border-color:rgba(255,122,0,.55);
+  transform:translateY(-2px);
+}
+.menu-toggle{
+  display:none;
+  width:46px;
+  height:44px;
+  place-items:center;
+  font-size:20px;
+  padding:0;
+}
+.top-menu.is-collapsed{
+  width:auto;
+  grid-template-columns:auto auto;
+}
+.top-menu.is-collapsed .top-menu-nav,
+.top-menu.is-collapsed .top-menu-actions,
+.top-menu.is-collapsed .top-menu-brand div:not(.logo){
+  display:none!important;
+}
+.top-menu.is-collapsed .menu-toggle{
+  display:grid;
+}
+.top-menu:not(.is-collapsed) .menu-toggle{
+  display:grid;
+}
+.slide{
+  padding-top:120px!important;
+}
+.slide-counter{
+  right:24px;
+  bottom:22px;
+}
+@media(max-width:1100px){
+  .top-menu{
+    left:16px;
+    right:16px;
+    top:12px;
+    width:auto;
+    transform:none;
+    grid-template-columns:auto auto;
+    justify-content:space-between;
+  }
+  .top-menu-brand h1,
+  .top-menu-brand span{display:none;}
+  .menu-toggle{display:grid;}
+  .top-menu-nav,
+  .top-menu-actions{
+    display:none!important;
+  }
+  .top-menu.is-open{
+    grid-template-columns:1fr auto;
+    align-items:start;
+  }
+  .top-menu.is-open .top-menu-nav{
+    display:flex!important;
+    grid-column:1 / -1;
+    width:100%;
+    margin-top:10px;
+    padding-bottom:4px!important;
+  }
+  .top-menu.is-open .top-menu-actions{
+    display:flex!important;
+    grid-column:1 / -1;
+    width:100%;
+    margin-top:8px;
+  }
+  .top-menu.is-open .menu-action{
+    flex:1;
+  }
+  .slide{padding-top:112px!important;}
+}
+@media print{
+  .top-menu,.progress-bar,.slide-counter{display:none!important;}
+  .slide{padding-top:72px!important;}
+}
+
+
+
+/* =========================================================
+   AJUSTE COMPACTO - CONTEÚDO SEM CORTAR / MELHOR PARA PDF
+   ========================================================= */
+:root{
+  --radius:22px;
+  --shadow:0 22px 70px rgba(0,0,0,.48);
+}
+
+/* Slides mais compactos */
+.slide{
+  min-height:100vh!important;
+  padding:92px 4.2vw 38px!important;
+  align-items:center!important;
+}
+
+.content{
+  max-width:1260px!important;
+}
+
+/* Tipografia reduzida e mais equilibrada */
+h2{
+  font-size:clamp(30px,3.55vw,58px)!important;
+  line-height:.98!important;
+  letter-spacing:-.055em!important;
+  margin-bottom:14px!important;
+  max-width:980px!important;
+}
+
+.lead{
+  font-size:clamp(15px,1.35vw,21px)!important;
+  line-height:1.38!important;
+  max-width:840px!important;
+}
+
+.kicker{
+  font-size:10.5px!important;
+  margin-bottom:12px!important;
+  letter-spacing:.14em!important;
+}
+
+.kicker::before{
+  width:32px!important;
+  height:2px!important;
+}
+
+/* Cards e painéis menores */
+.cards{
+  gap:12px!important;
+  margin-top:20px!important;
+}
+
+.cards.four{
+  gap:10px!important;
+}
+
+.card{
+  padding:14px!important;
+  border-radius:18px!important;
+}
+
+.panel{
+  padding:18px!important;
+  border-radius:22px!important;
+}
+
+.card h3,
+.panel h3{
+  font-size:18px!important;
+  margin-bottom:6px!important;
+  line-height:1.15!important;
+}
+
+.card p,
+.panel p,
+.list li{
+  font-size:14px!important;
+  line-height:1.36!important;
+}
+
+.icon{
+  width:42px!important;
+  height:42px!important;
+  border-radius:14px!important;
+  font-size:20px!important;
+  margin-bottom:9px!important;
+}
+
+/* Listas e blocos menores */
+.list{
+  gap:8px!important;
+  margin-top:12px!important;
+}
+
+.list li{
+  padding:9px 11px!important;
+  border-radius:12px!important;
+}
+
+.problem-grid{
+  gap:10px!important;
+  margin-top:18px!important;
+}
+
+.problem,
+.ok{
+  padding:11px 13px!important;
+  border-radius:13px!important;
+  font-size:14px!important;
+}
+
+/* Metodologia compacta */
+.steps{
+  gap:10px!important;
+  margin-top:20px!important;
+}
+
+.step{
+  padding:15px!important;
+  border-radius:18px!important;
+}
+
+.num{
+  width:40px!important;
+  height:40px!important;
+  border-radius:13px!important;
+  margin-bottom:9px!important;
+}
+
+.step:not(:last-child)::after{
+  right:-10px!important;
+  top:26px!important;
+  font-size:20px!important;
+}
+
+/* Comparativos compactos */
+.compare{
+  gap:14px!important;
+  margin-top:18px!important;
+}
+
+.split{
+  gap:26px!important;
+}
+
+.badges{
+  gap:8px!important;
+  margin-top:18px!important;
+}
+
+.pill{
+  padding:8px 11px!important;
+  font-size:13px!important;
+}
+
+.price{
+  font-size:38px!important;
+  margin:4px 0!important;
+}
+
+.quote{
+  font-size:clamp(34px,4.3vw,64px)!important;
+  line-height:1.04!important;
+}
+
+.quote small{
+  font-size:16px!important;
+  margin-top:14px!important;
+}
+
+.btn{
+  margin-top:18px!important;
+  padding:13px 20px!important;
+  border-radius:14px!important;
+}
+
+/* ROI mais compacto */
+.calc{
+  gap:16px!important;
+  margin-top:18px!important;
+}
+
+.calc label{
+  margin:8px 0 6px!important;
+  font-size:13px!important;
+}
+
+.calc input{
+  padding:11px 13px!important;
+  border-radius:12px!important;
+  font-size:14px!important;
+}
+
+.result strong{
+  font-size:46px!important;
+}
+
+/* Menu superior menor para liberar mais área útil */
+.top-menu{
+  top:10px!important;
+  padding:8px 10px!important;
+  border-radius:18px!important;
+  gap:10px!important;
+  width:min(94vw,1320px)!important;
+}
+
+.top-menu-brand .logo{
+  width:36px!important;
+  height:36px!important;
+  border-radius:12px!important;
+  font-size:15px!important;
+}
+
+.top-menu-brand h1{
+  font-size:13px!important;
+}
+
+.top-menu-brand span{
+  font-size:8.5px!important;
+}
+
+.top-menu-nav button{
+  padding:8px 9px!important;
+  font-size:10.5px!important;
+  border-radius:10px!important;
+}
+
+.menu-action,
+.menu-toggle{
+  padding:9px 10px!important;
+  border-radius:11px!important;
+  font-size:12px!important;
+}
+
+.menu-toggle{
+  width:38px!important;
+  height:36px!important;
+  font-size:17px!important;
+}
+
+.slide-counter{
+  right:18px!important;
+  bottom:16px!important;
+  padding:8px 11px!important;
+  font-size:10.5px!important;
+}
+
+/* Imagens e elementos grandes */
+.image-box{
+  min-height:380px!important;
+  border-radius:24px!important;
+}
+
+.img-title{
+  left:20px!important;
+  right:20px!important;
+  bottom:18px!important;
+}
+
+.img-title h3{
+  font-size:26px!important;
+}
+
+.img-title p{
+  font-size:14px!important;
+}
+
+/* Ajuste para telas menores */
+@media(max-width:1100px){
+  .slide{
+    padding:92px 18px 32px!important;
+    min-height:auto!important;
+  }
+  h2{
+    font-size:34px!important;
+  }
+  .lead{
+    font-size:16px!important;
+  }
+  .cards,
+  .cards.four,
+  .steps,
+  .compare,
+  .problem-grid,
+  .calc,
+  .split{
+    grid-template-columns:1fr!important;
+  }
+}
+
+/* PDF 1920x1080: conteúdo mais seguro dentro do slide */
+@media print{
+  @page{size:1920px 1080px;margin:0;}
+  .top-menu,
+  .progress-bar,
+  .slide-counter,
+  .topbar,
+  .side,
+  .toggle-sidebar,
+  .print-note{
+    display:none!important;
+  }
+  .main{
+    margin:0!important;
+    width:100%!important;
+  }
+  .slide{
+    width:1920px!important;
+    height:1080px!important;
+    min-height:1080px!important;
+    page-break-after:always!important;
+    padding:56px 86px!important;
+    overflow:hidden!important;
+  }
+  .content{
+    max-width:1600px!important;
+    transform:scale(.92)!important;
+    transform-origin:center center!important;
+  }
+  h2{
+    font-size:56px!important;
+  }
+  .lead{
+    font-size:21px!important;
+  }
+  .card,
+  .panel,
+  .image-box{
+    box-shadow:none!important;
+  }
+}
+
+
+/* =========================================================
+   POLIMENTO FINAL - ACESSIBILIDADE, MENU E RESPONSIVIDADE
+   ========================================================= */
+button,
+a,
+input{
+  font:inherit;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible{
+  outline:3px solid rgba(255,159,28,.86);
+  outline-offset:3px;
+}
+.top-menu{
+  isolation:isolate;
+}
+.top-menu::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  background:linear-gradient(135deg,rgba(255,255,255,.08),rgba(255,255,255,0));
+  pointer-events:none;
+  z-index:-1;
+}
+.top-menu-nav button{
+  min-height:40px;
+}
+.menu-action,
+.menu-toggle,
+.btn{
+  min-height:44px;
+}
+.btn{
+  align-items:center;
+  justify-content:center;
+  transition:transform .25s ease, box-shadow .25s ease, filter .25s ease;
+}
+.btn:hover{
+  transform:translateY(-2px);
+  filter:saturate(1.08);
+  box-shadow:0 24px 64px rgba(255,122,0,.42);
+}
+.slide-counter{
+  user-select:none;
+}
+.calc input{
+  min-height:48px;
+}
+@media(max-width:760px){
+  .slide{
+    padding-left:18px!important;
+    padding-right:18px!important;
+  }
+  .top-menu{
+    border-radius:18px;
+    padding:10px;
+  }
+  .top-menu.is-open .top-menu-actions{
+    flex-wrap:wrap;
+  }
+  h2{
+    font-size:clamp(29px,9vw,42px)!important;
+    letter-spacing:-.035em!important;
+  }
+  .lead{
+    font-size:16px!important;
+  }
+  .cards,
+  .cards.four,
+  .compare,
+  .calc{
+    gap:12px!important;
+  }
+  .price,
+  .result strong{
+    font-size:clamp(32px,12vw,48px)!important;
+  }
+  .quote{
+    font-size:clamp(32px,11vw,52px)!important;
+  }
+}
+</style>
+</head>
+<body>
+
+<header class="top-menu" id="topMenu" aria-label="Menu da apresentação">
+  <div class="top-menu-brand">
+    <div class="logo" aria-hidden="true">CF</div>
+    <div>
+      <h1>Cruz & Farias</h1>
+      <span>Consultoria</span>
+    </div>
+  </div>
+
+  <nav class="nav top-menu-nav" id="nav" aria-label="Navegação dos slides"></nav>
+
+  <div class="top-menu-actions">
+    <button class="menu-action" type="button" title="Exportar ou imprimir em PDF" onclick="window.print()">Exportar PDF</button>
+    <button class="menu-action" type="button" title="Avançar para o próximo slide" onclick="nextSlide()">Próximo</button>
+    <button id="toggleTopMenu" class="menu-toggle" type="button" aria-label="Recolher ou mostrar menu superior" aria-expanded="true" title="Recolher/mostrar menu superior (M)">☰</button>
+  </div>
+</header>
+<div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+<div class="slide-counter" id="slideCounter" aria-live="polite">01 / 20</div>
+<main class="main deck">
+<section class="slide" id="capa"><div class="bg" style="background-image:url('assets/01_gustavo_cidade.png')"></div><div class="content"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Deck Comercial Premium</div><h2 data-animate="reveal" style="--delay:180ms">Transformamos dados e processos em <span class="orange">resultados extraordinários.</span></h2><p class="lead" data-animate="fade-up" style="--delay:320ms">Consultoria executiva em ERP, BI, Governança, Automação e Transformação Operacional para empresas que precisam crescer com controle.</p><div class="badges" data-animate="fade-up" style="--delay:460ms"><span class="pill">ERP</span><span class="pill">BI</span><span class="pill">Processos</span><span class="pill">Automação</span><span class="pill">Governança</span></div></div></section>
+<section class="slide" id="quem-somos"><div class="bg" style="background-image:url('assets/02_reuniao_dashboard.png')"></div><div class="content"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Quem Somos</div><h2 data-animate="reveal" style="--delay:180ms">Experiência que gera confiança. Estratégia que gera resultado.</h2><p class="lead" data-animate="fade-up" style="--delay:320ms">Unimos visão técnica, operacional e financeira para resolver problemas escondidos entre sistemas, planilhas e processos manuais.</p><div class="cards"><div class="card" data-animate="fade-up"><div class="icon">🧭</div><h3>Visão Executiva</h3><p>Conectamos tecnologia ao que realmente importa: produtividade, previsibilidade e margem.</p></div><div class="card" data-animate="fade-up"><div class="icon">⚙️</div><h3>Execução Prática</h3><p>Estruturamos processos, indicadores, fluxos e automações aplicáveis à rotina.</p></div><div class="card" data-animate="fade-up"><div class="icon">📈</div><h3>Resultado Mensurável</h3><p>Redução de retrabalho, padronização e confiabilidade gerencial.</p></div></div></div></section>
+<section class="slide" id="problema"><div class="bg" style="background-image:url('assets/03_problema_retrabalho.png')"></div><div class="content"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Dor do Mercado</div><h2 data-animate="reveal" style="--delay:180ms">O problema que a maioria das empresas enfrenta.</h2><p class="lead" data-animate="fade-up" style="--delay:320ms">Bons sistemas não garantem bons resultados sem bons processos. A falha geralmente está na conexão entre pessoas, áreas, ERP, dados e gestão.</p><div class="problem-grid"><div class="problem" data-animate="fade-up">❌ Planilhas paralelas</div><div class="problem" data-animate="fade-up">❌ Dados divergentes</div><div class="problem" data-animate="fade-up">❌ Relatórios manuais</div><div class="problem" data-animate="fade-up">❌ Falta de integração</div><div class="problem" data-animate="fade-up">❌ Baixa visibilidade</div><div class="problem" data-animate="fade-up">❌ Decisões por achismo</div></div></div></section>
+<section class="slide" id="missao"><div class="bg" style="background-image:url('assets/04_missao_montanha.png')"></div><div class="content"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Nossa Missão</div><h2 data-animate="reveal" style="--delay:180ms">Transformar operação em um sistema inteligente de gestão.</h2><p class="lead" data-animate="fade-up" style="--delay:320ms">Criamos ambientes onde processos eficientes, dados confiáveis e pessoas alinhadas produzem decisões melhores e resultados consistentes.</p><div class="cards four"><div class="card" data-animate="fade-up"><div class="icon">🧩</div><h3>Processos</h3><p>Fluxos claros e responsabilidades definidas.</p></div><div class="card" data-animate="fade-up"><div class="icon">🗃️</div><h3>Dados</h3><p>Informações padronizadas e validadas.</p></div><div class="card" data-animate="fade-up"><div class="icon">🎯</div><h3>Decisões</h3><p>Indicadores conectados às metas reais.</p></div><div class="card" data-animate="fade-up"><div class="icon">🚀</div><h3>Resultados</h3><p>Produtividade, previsibilidade e controle.</p></div></div></div></section>
+<section class="slide" id="pilares"><div class="bg" style="background-image:url('assets/05_fundo_dados.png')"></div><div class="content"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Nossos Pilares</div><h2 data-animate="reveal" style="--delay:180ms">Os cinco pilares da transformação operacional.</h2><div class="cards"><div class="card" data-animate="fade-up"><div class="icon">👥</div><h3>Pessoas</h3><p>Perfis, papéis, treinamento e cultura de uso dos sistemas.</p></div><div class="card" data-animate="fade-up"><div class="icon">🔄</div><h3>Processos</h3><p>AS-IS, TO-BE, gargalos, alçadas e padronização.</p></div><div class="card" data-animate="fade-up"><div class="icon">🖥️</div><h3>Tecnologia</h3><p>ERP, BI, WMS, APIs, integrações e automações.</p></div><div class="card" data-animate="fade-up"><div class="icon">📊</div><h3>Dados</h3><p>Governança, qualidade e fonte única da verdade.</p></div><div class="card" data-animate="fade-up"><div class="icon">🏆</div><h3>Resultado</h3><p>Eficiência, margem e crescimento sustentável.</p></div></div></div></section>
+<section class="slide" id="metodologia"><div class="bg contain" style="background-image:url('assets/06_metodologia_icones.png')"></div><div class="content"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Metodologia</div><h2 data-animate="reveal" style="--delay:180ms">Método CF de Transformação Operacional.</h2><p class="lead" data-animate="fade-up" style="--delay:320ms">Um processo simples, executivo e prático para sair da desordem operacional e chegar em uma gestão orientada por dados.</p><div class="steps"><div class="step" data-animate="fade-up"><div class="num">01</div><h3>AS-IS</h3><p>Entendimento atual.</p></div><div class="step" data-animate="fade-up"><div class="num">02</div><h3>Diagnóstico</h3><p>Gargalos e riscos.</p></div><div class="step" data-animate="fade-up"><div class="num">03</div><h3>TO-BE</h3><p>Cenário ideal.</p></div><div class="step" data-animate="fade-up"><div class="num">04</div><h3>Implantação</h3><p>Processos e indicadores.</p></div><div class="step" data-animate="fade-up"><div class="num">05</div><h3>Monitoramento</h3><p>Rotina e evolução.</p></div></div></div></section>
+<section class="slide" id="atuacao"><div class="bg" style="background-image:url('assets/07_construcao_logistica.png')"></div><div class="content split"><div><div class="kicker" data-animate="fade-down" style="--delay:80ms">Atuação</div><h2 data-animate="reveal" style="--delay:180ms">Construção civil, incorporação, logística e operações.</h2><p class="lead" data-animate="fade-up" style="--delay:320ms">Sienge, Prevision, WMS Senior, Sankhya, orçamento, compras, estoque, expedição, fluxo de caixa, DRE, viabilidade e governança.</p></div><div class="panel"><h3>Onde atuamos</h3><ul class="list"><li>Construção Civil e Incorporação</li><li>Logística e Operações</li><li>ERP, WMS e Integrações</li><li>BI, Indicadores e Automação</li></ul></div></div></section>
+<section class="slide" id="diagnostico"><div class="bg" style="background-image:url('assets/08_notebook_dashboard.png')"></div><div class="content"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Oferta de Entrada</div><h2 data-animate="reveal" style="--delay:180ms">Diagnóstico Operacional Inteligente.</h2><p class="lead" data-animate="fade-up" style="--delay:320ms">A porta de entrada ideal para empresas que querem descobrir onde perdem tempo, dinheiro e previsibilidade.</p><div class="compare"><div class="panel before"><h3>O que analisamos</h3><ul class="list"><li>ERP e parametrizações</li><li>Processos e fluxos</li><li>Dados, planilhas e relatórios</li><li>Indicadores e governança</li></ul></div><div class="panel after"><h3>O que entregamos</h3><ul class="list"><li>Relatório executivo</li><li>Mapa dos gargalos</li><li>Plano de ação priorizado</li><li>Oportunidades de automação</li></ul></div></div></div></section>
+<section class="slide" id="case"><div class="bg" style="background-image:url('assets/09_reducao_80.png')"></div><div class="content"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Case de Sucesso</div><h2 data-animate="reveal" style="--delay:180ms">Reduzimos em até <span class="orange">80%</span> o tempo de geração de relatórios.</h2><p class="lead" data-animate="fade-up" style="--delay:320ms">Quando ERP, BI e processo trabalham juntos, a empresa deixa de correr atrás da informação e passa a usar a informação para decidir.</p><div class="compare"><div class="panel before"><h3>Antes</h3><ul class="list"><li>❌ 3 planilhas diferentes</li><li>❌ 4 horas para consolidar</li><li>❌ Informações divergentes</li></ul></div><div class="panel after"><h3>Depois</h3><ul class="list"><li>✅ Dashboard automático</li><li>✅ Atualização recorrente</li><li>✅ Fonte única da verdade</li></ul></div></div></div></section>
+<section class="slide" id="antes-depois"><div class="bg" style="background-image:url('assets/10_antes_depois.png')"></div><div class="content"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Antes x Depois</div><h2 data-animate="reveal" style="--delay:180ms">Da desordem operacional à gestão estratégica.</h2><p class="lead" data-animate="fade-up" style="--delay:320ms">Menos planilhas, menos achismo, mais dados confiáveis e resultados previsíveis.</p></div></section>
+<section class="slide" id="dashboards"><div class="bg" style="background-image:url('assets/11_dashboard_executivo.png')"></div><div class="content split"><div><div class="kicker" data-animate="fade-down" style="--delay:80ms">Dashboards Executivos</div><h2 data-animate="reveal" style="--delay:180ms">Informação na hora certa para decisões melhores.</h2><p class="lead" data-animate="fade-up" style="--delay:320ms">Fluxo de caixa, DRE, orçamento, curva de vendas, compras, inadimplência, estoque, operação e produtividade.</p></div><div class="panel"><h3>Indicadores que fazem sentido</h3><ul class="list"><li>📊 Visão executiva</li><li>🎯 KPIs por área</li><li>🔍 Análise de desvios</li><li>⚡ Atualização recorrente</li></ul></div></div></section>
+<section class="slide" id="arquitetura"><div class="bg contain" style="background-image:url('assets/12_arquitetura_integracao.png')"></div><div class="content"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Arquitetura de Integração</div><h2 data-animate="reveal" style="--delay:180ms">Integração + automação + inteligência = resultados.</h2><div class="cards"><div class="card" data-animate="fade-up"><h3>APIs</h3><p>Conectam sistemas e reduzem processos manuais.</p></div><div class="card" data-animate="fade-up"><h3>Banco de Dados</h3><p>Centraliza informações e estrutura uma fonte única da verdade.</p></div><div class="card" data-animate="fade-up"><h3>Dashboards</h3><p>Transformam dados em decisão executiva.</p></div></div></div></section>
+<section class="slide" id="wms"><div class="bg" style="background-image:url('assets/13_wms_armazem.png')"></div><div class="content split"><div><div class="kicker" data-animate="fade-down" style="--delay:80ms">WMS na Prática</div><h2 data-animate="reveal" style="--delay:180ms">Operação logística eficiente exige processo, sistema e governança.</h2><p class="lead" data-animate="fade-up" style="--delay:320ms">WMS, ERP, estoque, expedição, inventário, rastreabilidade e indicadores de performance conectados.</p></div><div class="panel"><h3>Frentes de atuação</h3><ul class="list"><li>Recebimento e conferência</li><li>Endereçamento e armazenagem</li><li>Separação e expedição</li><li>Inventário e rastreabilidade</li></ul></div></div></section>
+<section class="slide" id="fluxo"><div class="bg contain" style="background-image:url('assets/14_fluxo_processos.png')"></div><div class="content"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Fluxo de Processos</div><h2 data-animate="reveal" style="--delay:180ms">Processos bem definidos geram resultados consistentes.</h2><p class="lead" data-animate="fade-up" style="--delay:320ms">Planejamento, compras, recebimento, execução, financeiro e análise conectados por indicadores e governança.</p></div></section>
+<section class="slide" id="beneficios"><div class="bg" style="background-image:url('assets/15_beneficios_resultados.png')"></div><div class="content"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Benefícios Gerados</div><h2 data-animate="reveal" style="--delay:180ms">Resultados que impactam diretamente o lucro da empresa.</h2><div class="cards four"><div class="card" data-animate="fade-up"><div class="icon">⏱️</div><h3>Menos retrabalho</h3><p>Redução de tarefas manuais e repetitivas.</p></div><div class="card" data-animate="fade-up"><div class="icon">📈</div><h3>Mais produtividade</h3><p>Equipes focadas em análise, não consolidação.</p></div><div class="card" data-animate="fade-up"><div class="icon">💰</div><h3>Previsibilidade</h3><p>Visão financeira e operacional mais clara.</p></div><div class="card" data-animate="fade-up"><div class="icon">🛡️</div><h3>Governança</h3><p>Processos padronizados e dados confiáveis.</p></div></div></div></section>
+<section class="slide" id="sobre"><div class="bg" style="background-image:url('assets/01_gustavo_cidade.png')"></div><div class="content"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Sobre Gustavo Farias</div><h2 data-animate="reveal" style="--delay:180ms">Especialista em transformação operacional, ERP, BI e governança de processos.</h2><p class="lead" data-animate="fade-up" style="--delay:320ms">Atuação prática conectando sistemas corporativos, dados, processos, operação e gestão. Experiência com Sienge, Prevision, WMS Senior, Sankhya, Power BI, automações, indicadores e melhoria contínua.</p><div class="badges" data-animate="fade-up" style="--delay:460ms"><span class="pill">Sienge</span><span class="pill">Prevision</span><span class="pill">Senior WMS</span><span class="pill">Sankhya</span><span class="pill">Power BI</span></div></div></section>
+<section class="slide" id="planos"><div class="bg" style="background-image:url('assets/17_aperto_maos.png')"></div><div class="content"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Planos de Contratação</div><h2 data-animate="reveal" style="--delay:180ms">Soluções flexíveis para empresas que querem crescer com controle.</h2><div class="cards"><div class="panel"><h3>Diagnóstico Operacional</h3><div class="price">R$ 497+</div><p>Análise executiva, mapa de gargalos e plano de ação.</p></div><div class="panel"><h3>Projeto de Melhoria</h3><div class="price">R$ 3k+</div><p>Mapeamento, implantação, dashboards, automações e governança.</p></div><div class="panel"><h3>Transformação Completa</h3><div class="price">R$ 15k+</div><p>Diagnóstico, PMO, ERP, BI, automação e acompanhamento executivo.</p></div></div></div></section>
+<section class="slide" id="roi"><div class="bg" style="background-image:url('assets/05_fundo_dados.png')"></div><div class="content"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Simulador de ROI</div><h2 data-animate="reveal" style="--delay:180ms">Quanto custa manter retrabalho?</h2><p class="lead" data-animate="fade-up" style="--delay:320ms">Use em reunião para mostrar o custo mensal estimado de horas improdutivas.</p><div class="calc"><div class="panel"><label>Quantidade de pessoas</label><input id="pessoas" type="number" min="0" step="1" value="5" inputmode="numeric" oninput="calcROI()"><label>Horas perdidas por semana por pessoa</label><input id="horas" type="number" min="0" step="0.5" value="4" inputmode="decimal" oninput="calcROI()"><label>Custo médio da hora</label><input id="valor" type="number" min="0" step="1" value="45" inputmode="decimal" oninput="calcROI()"></div><div class="panel result"><p class="muted">Custo estimado mensal do retrabalho</p><strong id="roiResultado">R$ 3.600</strong><p class="muted">Esse é o dinheiro invisível que a operação perde todos os meses.</p></div></div></div></section>
+<section class="slide" id="contato"><div class="bg" style="background-image:url('assets/16_conexao_cidade.png')"></div><div class="content cta"><div class="kicker" data-animate="fade-down" style="--delay:80ms">Pronto para transformar sua operação?</div><h2 data-animate="reveal" style="--delay:180ms">Vamos conversar sobre onde sua empresa perde tempo, controle e resultado.</h2><p class="lead" data-animate="fade-up" style="--delay:320ms">Cruz & Farias Consultoria — Transformação Operacional • ERP • BI • Processos • Governança • Automação</p><a class="btn" href="mailto:gustavohenriquefarias161@gmail.com" aria-label="Solicitar diagnóstico por e-mail">Solicitar Diagnóstico</a></div></section>
+<section class="slide" id="frase"><div class="bg" style="background-image:url('assets/16_conexao_cidade.png')"></div><div class="content cta"><p class="quote">“Dados conectam. Processos transformam. Pessoas fazem acontecer. Resultados permanecem.”<small>Cruz & Farias Consultoria</small></p></div></section>
+</main>
+<script>
+(function(){
+  const sections = [...document.querySelectorAll(".slide")];
+  const nav = document.getElementById("nav");
+  const topMenu = document.getElementById("topMenu");
+  const toggleTopMenu = document.getElementById("toggleTopMenu");
+  const progressBar = document.getElementById("progressBar");
+  const slideCounter = document.getElementById("slideCounter");
+  const labels = ["01. Capa","02. Quem Somos","03. Problema","04. Missão","05. Pilares","06. Metodologia","07. Atuação","08. Diagnóstico","09. Case 80%","10. Antes x Depois","11. Dashboards","12. Arquitetura","13. WMS","14. Fluxo","15. Benefícios","16. Sobre Gustavo","17. Planos","18. ROI","19. Contato","20. Frase Final"];
+  let currentIndex = 0;
+
+  function goTo(index){
+    const target = sections[Math.max(0, Math.min(sections.length - 1, index))];
+    if(target) target.scrollIntoView({behavior:"smooth", block:"start"});
+  }
+
+  function nextSlide(){
+    goTo((currentIndex + 1) % sections.length);
+  }
+
+  function prevSlide(){
+    goTo((currentIndex - 1 + sections.length) % sections.length);
+  }
+
+  window.nextSlide = nextSlide;
+  window.prevSlide = prevSlide;
+
+  if(nav){
+    nav.innerHTML = "";
+    sections.forEach((section, index)=>{
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = labels[index] || section.id;
+      button.dataset.target = section.id;
+      button.setAttribute("aria-label", `Ir para ${button.textContent}`);
+      button.addEventListener("click", ()=>{
+        goTo(index);
+        if(window.innerWidth <= 1100) topMenu?.classList.remove("is-open");
+      });
+      nav.appendChild(button);
+    });
+  }
+
+  const buttons = nav ? [...nav.querySelectorAll("button")] : [];
+
+  function updateState(){
+    let active = 0;
+    sections.forEach((section, index)=>{
+      if(window.scrollY >= section.offsetTop - Math.max(160, window.innerHeight * .28)) active = index;
+    });
+    currentIndex = active;
+
+    buttons.forEach((button, index)=>{
+      const isActive = index === currentIndex;
+      button.classList.toggle("active", isActive);
+      button.setAttribute("aria-current", isActive ? "true" : "false");
+    });
+
+    const currentNumber = String(currentIndex + 1).padStart(2,"0");
+    const totalNumber = String(sections.length).padStart(2,"0");
+    if(slideCounter) slideCounter.textContent = `${currentNumber} / ${totalNumber}`;
+
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+    if(progressBar) progressBar.style.width = `${Math.min(100, Math.max(0, progress))}%`;
+  }
+
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add("is-visible");
+        [...entry.target.querySelectorAll("[data-animate]")].forEach((element, index)=>{
+          if(!element.style.getPropertyValue("--delay")){
+            element.style.setProperty("--delay", `${Math.min(700, 110 + index * 80)}ms`);
+          }
+        });
+      }
+    });
+  }, {threshold:.22});
+
+  sections.forEach(section=>observer.observe(section));
+
+  function toggleMenu(){
+    if(!topMenu) return;
+    if(window.innerWidth <= 1100){
+      topMenu.classList.toggle("is-open");
+      toggleTopMenu?.setAttribute("aria-expanded", topMenu.classList.contains("is-open") ? "true" : "false");
+    }else{
+      topMenu.classList.toggle("is-collapsed");
+      toggleTopMenu?.setAttribute("aria-expanded", topMenu.classList.contains("is-collapsed") ? "false" : "true");
+    }
+  }
+
+  toggleTopMenu?.addEventListener("click", toggleMenu);
+
+  document.addEventListener("keydown", (event)=>{
+    const key = event.key.toLowerCase();
+    const tag = event.target?.tagName?.toLowerCase();
+    if(tag === "input" || tag === "textarea" || event.target?.isContentEditable) return;
+
+    if(key === "m") toggleMenu();
+    if(event.key === "ArrowRight" || event.key === "ArrowDown" || event.key === "PageDown" || key === " "){
+      event.preventDefault();
+      nextSlide();
+    }
+    if(event.key === "ArrowLeft" || event.key === "ArrowUp" || event.key === "PageUp"){
+      event.preventDefault();
+      prevSlide();
+    }
+    if(event.key === "Home"){
+      event.preventDefault();
+      goTo(0);
+    }
+    if(event.key === "End"){
+      event.preventDefault();
+      goTo(sections.length - 1);
+    }
+  });
+
+  window.calcROI = function(){
+    const people = Math.max(0, Number(document.getElementById("pessoas")?.value) || 0);
+    const hours = Math.max(0, Number(document.getElementById("horas")?.value) || 0);
+    const hourlyRate = Math.max(0, Number(document.getElementById("valor")?.value) || 0);
+    const total = people * hours * hourlyRate * 4;
+    const target = document.getElementById("roiResultado");
+    if(target){
+      target.textContent = total.toLocaleString("pt-BR", {
+        style:"currency",
+        currency:"BRL",
+        maximumFractionDigits:0
+      });
+    }
+  };
+
+  window.addEventListener("scroll", updateState, {passive:true});
+  window.addEventListener("resize", updateState);
+  window.calcROI();
+  updateState();
+})();
+</script>
+</body>
+</html>
